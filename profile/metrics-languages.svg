@@ -16,20 +16,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 31.1mb of code in 17295 edited files across 2268 commits</small>
+                <small>estimation from 31.1mb of code in 17348 edited files across 2287 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="202.1219749098378" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="202.1219749098378" y="0" width="174.4827801191627" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="376.6047550290005" y="0" width="39.96076837122396" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="416.56552340022444" y="0" width="25.39774679037203" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="441.9632701905965" y="0" width="7.788520567363678" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="449.7517907579602" y="0" width="7.628479484342487" height="8" fill="#F05138"/>
-                    <rect mask="url(#languages-bar)" x="457.3802702423027" y="0" width="1.6327681820187103" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="459.01303842432145" y="0" width="0.986961575678613" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="202.3458195727148" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="202.3458195727148" y="0" width="174.3251292535596" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="376.6709488262744" y="0" width="39.933819035944005" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="416.6047678622184" y="0" width="25.374799100272543" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="441.97956696249094" y="0" width="7.781483385766881" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="449.7610503482578" y="0" width="7.621586905068354" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="457.38263725332615" y="0" width="1.6312929228725144" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="459.0139301761987" y="0" width="0.9860698238013418" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -42,7 +42,7 @@
                             </div>
                             <small>
                                 <div>167k lines</div>
-                                <div>43.94%</div>
+                                <div>43.99%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -54,7 +54,7 @@
                             </div>
                             <small>
                                 <div>34.1k lines</div>
-                                <div>8.69%</div>
+                                <div>8.68%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -92,7 +92,7 @@
                             </div>
                             <small>
                                 <div>152k lines</div>
-                                <div>37.93%</div>
+                                <div>37.9%</div>
                             </small>
                         </div>
                         <div class="field language details">

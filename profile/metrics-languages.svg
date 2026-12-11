@@ -16,20 +16,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 31.9mb of code in 17521 edited files across 2309 commits</small>
+                <small>estimation from 32.6mb of code in 17660 edited files across 2336 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="195.86400335360176" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="195.86400335360176" y="0" width="168.61975854826923" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="364.483761901871" y="0" width="40.400388930835106" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="404.8841508327061" y="0" width="24.897874875577564" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="429.78202570828364" y="0" width="20.314128383456936" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="450.0961540917406" y="0" width="7.372145078510157" height="8" fill="#F05138"/>
-                    <rect mask="url(#languages-bar)" x="457.4682991702507" y="0" width="1.5779034265115683" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="459.0462025967623" y="0" width="0.9537974032376717" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="196.32012882074116" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="196.32012882074116" y="0" width="167.77324249799483" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="364.09337131873605" y="0" width="40.28835969303162" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="404.3817310117676" y="0" width="24.80519296883863" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="429.18692398060625" y="0" width="20.958950052575172" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="450.1458740331814" y="0" width="7.335134948809824" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="457.48100898199124" y="0" width="1.5699819314992112" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="459.05099091349047" y="0" width="0.949009086509537" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -41,8 +41,8 @@
                                 Rust
                             </div>
                             <small>
-                                <div>167k lines</div>
-                                <div>42.58%</div>
+                                <div>169k lines</div>
+                                <div>42.68%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -53,8 +53,8 @@
                                 TSX
                             </div>
                             <small>
-                                <div>35.4k lines</div>
-                                <div>8.78%</div>
+                                <div>35.5k lines</div>
+                                <div>8.76%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -65,8 +65,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>12.3k lines</div>
-                                <div>4.42%</div>
+                                <div>13k lines</div>
+                                <div>4.56%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -92,7 +92,7 @@
                             </div>
                             <small>
                                 <div>152k lines</div>
-                                <div>36.66%</div>
+                                <div>36.47%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -104,7 +104,7 @@
                             </div>
                             <small>
                                 <div>20.2k lines</div>
-                                <div>5.41%</div>
+                                <div>5.39%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -116,7 +116,7 @@
                             </div>
                             <small>
                                 <div>7.65k lines</div>
-                                <div>1.6%</div>
+                                <div>1.59%</div>
                             </small>
                         </div>
                         <div class="field language details">
